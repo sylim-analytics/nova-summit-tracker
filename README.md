@@ -16,7 +16,7 @@ An in-person + Microsoft Teams summit with multiple panels, media support, mid-d
 | **Media Services** | Microphones per session, recording, Teams and playback support |
 | **Room Layout** | Setup, quantities, placement, mid-day changes |
 | **Catering** | Menu sized to RSVPs plus a walk-in allowance; timeline |
-| **Run of Show** | Time, agenda item, presenters, emcee cues |
+| **Event Schedule** | Time, agenda item, presenters, emcee cues |
 
 **Plus:** AI-drafted agendas, table tents, and notecards, each reviewed for accuracy before printing.
 
